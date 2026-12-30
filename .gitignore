@@ -1,0 +1,53 @@
+# Unity 项目 .gitignore
+# 注意：千万不要忽略 *.meta 文件，Assets 下每个资源都有对应的 .meta（保存 GUID）。
+
+# Unity 生成的目录：体积大、可由引擎重建，一律不提交
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/ProfilerCaptures/
+/Assets/_Recovery/
+
+# IDE / 编辑器自动生成（换台电脑会重新生成）
+.vs/
+.vsconfig
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity 构建产物
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# 崩溃日志与临时文件
+sysinfo.txt
+*.stackdump
+*.tmp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+/Assets/_Recovery.meta
